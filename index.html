@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <title>Arithmetic Operations Assignment</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1>Welcome to the Arithmetic Operations </h1>
+    <form id="arithmeticForm" onsubmit="event.preventDefault();" method="post">
+      <div class="form-container">
+        <div class="form-group">
+          <label for="firstNumber">First Number:</label>
+          <input type="number" id="firstNumber" placeholder="First Number" required>
+        </div>
+        <div class="form-group">
+          <label for="secondNumber">Second Number:</label>
+          <input type="number" id="secondNumber" placeholder="Second Number" required>
+        </div>
+        <div class="button-group">
+          <button type="button" onclick="performOperation('add')">Add</button>
+          <button type="button" onclick="performOperation('subtract')">Subtract</button>
+          <button type="button" onclick="performOperation('multiply')">Multiply</button>
+          <button type="button" onclick="performOperation('divide')">Divide</button>
+        </div>
+      </div>
+    </form>
+    <div id="result" class="result">
+        Result: <span id="resultValue"></span>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
